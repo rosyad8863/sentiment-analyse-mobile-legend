@@ -1,0 +1,9 @@
+﻿Keterangan,Nilai
+Jumlah seluruh data,30737.0
+Jumlah data latih,24589.0
+Jumlah data uji,6148.0
+Jumlah fitur TF-IDF,10000.0
+Jumlah komponen SVD,700.0
+Explained variance SVD,0.5221493943313313
+Akurasi model,0.8392973324658426
+Jumlah salah klasifikasi,988.0
